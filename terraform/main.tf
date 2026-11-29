@@ -36,7 +36,7 @@ resource "aws_iam_role" "gha" {
       Condition = {
         StringEquals = {
           "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com",
-          "token.actions.githubusercontent.com:sub" = "repo:${var.github_repo}:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub" = "repo:KartikSharma0609@178472447/devops-observability-gitops@1461414785:ref:refs/heads/main"
         }
       }
     }]
