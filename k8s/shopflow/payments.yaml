@@ -11,7 +11,7 @@ spec:
     spec:
       containers:
         - name: payments
-          image: payments:local
+          image: 689505268101.dkr.ecr.ap-south-1.amazonaws.com/shopflow/payments:58974e3
           imagePullPolicy: IfNotPresent
           ports: [{ containerPort: 3002 }]
           env:

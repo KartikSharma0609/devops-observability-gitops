@@ -11,7 +11,7 @@ spec:
     spec:
       containers:
         - name: orders
-          image: orders:local
+          image: 689505268101.dkr.ecr.ap-south-1.amazonaws.com/shopflow/orders:58974e3
           imagePullPolicy: IfNotPresent
           ports: [{ containerPort: 3001 }]
           env:
